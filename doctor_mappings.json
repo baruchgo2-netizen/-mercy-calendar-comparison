@@ -1,0 +1,189 @@
+{
+  "aliases": [
+    {
+      "normalized": "Bende",
+      "mercy_raw": "Bende, Vamshi",
+      "remote_raw": "Bende Vamshi"
+    },
+    {
+      "normalized": "Bonda",
+      "mercy_raw": "Bonda, Sri Lakshmi",
+      "remote_raw": "Bonda Sri Lakshmi Kala"
+    },
+    {
+      "normalized": "Mamidwar",
+      "mercy_raw": "Mamidwar, Monika",
+      "remote_raw": "Mamidwar Monika"
+    },
+    {
+      "normalized": "Axelbaum",
+      "mercy_raw": "Axelbaum, Jan",
+      "remote_raw": "Axelbaum Jan"
+    },
+    {
+      "normalized": "Din",
+      "mercy_raw": "Din, Nizam",
+      "remote_raw": "Din Nizam"
+    },
+    {
+      "normalized": "Makridis",
+      "mercy_raw": "Makridis, Dimitrios",
+      "remote_raw": "Makridis Dimitrios"
+    },
+    {
+      "normalized": "Wiredu",
+      "mercy_raw": "Agyako-Wiredu, David",
+      "remote_raw": "Agyako-Wiredu David"
+    },
+    {
+      "normalized": "Gurjar",
+      "mercy_raw": "Gurjar, Milind",
+      "remote_raw": "Gurjar Milind"
+    },
+    {
+      "normalized": "Khan Haroon",
+      "mercy_raw": "Khan, Muhammad",
+      "remote_raw": "Khan Haroon"
+    },
+    {
+      "normalized": "Kshirsagar",
+      "mercy_raw": "Kshirsagar, Ravi",
+      "remote_raw": "Kshirsagar Ravi"
+    },
+    {
+      "normalized": "Mahesh",
+      "mercy_raw": "Mahesh, Sujatha",
+      "remote_raw": "Mahesh Sujatha"
+    },
+    {
+      "normalized": "Sohail Romina",
+      "mercy_raw": "Sohail, Romina",
+      "remote_raw": "Sohail Romina"
+    },
+    {
+      "normalized": "Bhandary",
+      "mercy_raw": "Bhandary, Siddartha",
+      "remote_raw": "Bhandary Siddartha"
+    },
+    {
+      "normalized": "Khan",
+      "mercy_raw": "Khan, Sharif-Uz-Zaman",
+      "remote_raw": "Khan Sharif"
+    },
+    {
+      "normalized": "Harigovind",
+      "mercy_raw": "Harigovind, Shalini",
+      "remote_raw": "Harigovind Shalini"
+    },
+    {
+      "normalized": "Abaalkhail",
+      "mercy_raw": "Abaalkhail, Nawaf",
+      "remote_raw": "Abaalkhail Nawaf"
+    },
+    {
+      "normalized": "Adhikari",
+      "mercy_raw": "Adhikari, Prabhat",
+      "remote_raw": "Adhikari Prabhat"
+    },
+    {
+      "normalized": "Alamiri",
+      "mercy_raw": "Alamiri, Khalid",
+      "remote_raw": "Alamiri Khalid"
+    },
+    {
+      "normalized": "Alamro",
+      "mercy_raw": "Alamro, Suliman",
+      "remote_raw": "Alamro Suliman"
+    },
+    {
+      "normalized": "Almeshal",
+      "mercy_raw": "Almeshal, Nawaf",
+      "remote_raw": "Almeshal Nawaf"
+    },
+    {
+      "normalized": "Dela Cruz",
+      "mercy_raw": "Dela Cruz, Anton",
+      "remote_raw": "Dela Cruz Anton"
+    },
+    {
+      "normalized": "Isakow",
+      "mercy_raw": "Isakow, Warren",
+      "remote_raw": "Isakow Warren"
+    },
+    {
+      "normalized": "Kashif",
+      "mercy_raw": "Kashif, Waqar",
+      "remote_raw": "Kashif Waqar"
+    },
+    {
+      "normalized": "Kazmi",
+      "mercy_raw": "Kazmi, Murtaza",
+      "remote_raw": "Kazmi Murtaza"
+    },
+    {
+      "normalized": "Khan, Sohail",
+      "mercy_raw": "Khan, Sohail",
+      "remote_raw": "Khan, Sohail"
+    },
+    {
+      "normalized": "Klein",
+      "mercy_raw": "Klein, Jonathan",
+      "remote_raw": "Klein Tzvi"
+    },
+    {
+      "normalized": "Kupferberg",
+      "mercy_raw": "Kupferberg, David",
+      "remote_raw": "Kupferberg David"
+    },
+    {
+      "normalized": "Mandavilli",
+      "mercy_raw": "Mandavilli, Kartikeya",
+      "remote_raw": "Mandavilli Kartikeya"
+    },
+    {
+      "normalized": "Mohan",
+      "mercy_raw": "Mohan, Kinila",
+      "remote_raw": "Mohan Kinila"
+    },
+    {
+      "normalized": "Mummadi",
+      "mercy_raw": "Mummadi, Srinivas",
+      "remote_raw": "Mummadi Sri"
+    },
+    {
+      "normalized": "Musumbi",
+      "mercy_raw": "Musumbi, Martin",
+      "remote_raw": "Musumbi Martin"
+    },
+    {
+      "normalized": "Habib Aanan",
+      "mercy_raw": "Naeem, Adnan",
+      "remote_raw": "Habib Adnan"
+    },
+    {
+      "normalized": "Osei",
+      "mercy_raw": "Osei, Lawrence",
+      "remote_raw": "Osei Lawrence"
+    },
+    {
+      "normalized": "Ramasubban",
+      "mercy_raw": "Ramasubban, Suresh",
+      "remote_raw": "Ramasubban Suresh"
+    },
+    {
+      "normalized": "Tashkandi",
+      "mercy_raw": "Tashkandi, Yasir",
+      "remote_raw": "Tashkandi Yasir"
+    },
+    {
+      "normalized": "Varadarajalu",
+      "mercy_raw": "Varadarajalu, Lakshmi",
+      "remote_raw": "Varadarajalu Lakshmi"
+    },
+    {
+      "normalized": "Yap",
+      "mercy_raw": "Yap, Vanessa",
+      "remote_raw": "Yap Vanessa"
+    }
+  ]
+}
